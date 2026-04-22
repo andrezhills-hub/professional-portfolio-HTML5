@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data | Performance Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* style.css */
+body { font-family: sans-serif; background: #f0f4f0; color: #333; margin: 0; }
+header { background: #2e5a27; color: white; padding: 20px; text-align: center; }
+nav { background: #333; padding: 10px; }
+nav ul { display: flex; list-style: none; justify-content: center; gap: 20px; margin: 0; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+main { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+thead { background: #2e5a27; color: white; }
+form { display: grid; gap: 10px; }
+button { background: #2e5a27; color: white; padding: 10px; border: none; cursor: pointer; border-radius: 4px; }
+figure img { max-width: 100%; border-radius: 5px; }
+
+</style>
+<body>
+    <header><h1> Data</h1></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Bio</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="data.html">Results</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <!-- Requirement: Complex Table with thead, tbody, tfoot, and scope -->
+        <table>
+            <caption>Tourism Performance Results 2025</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Region</th>
+                    <th scope="col">Transport Type</th>
+                    <th scope="col">Wildlife Sightings</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Northern Circuit</th>
+                    <td>Land Rover</td>
+                    <td>High</td>
+                </tr>
+                <tr>
+                    <th scope="row">Coastal Delta</th>
+                    <td>River Boat</td>
+                    <td>Medium</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">Overall Efficiency: 94%</td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+    <footer><p>&copy; 2026 ANDREZ Professional Semantic Portfolio</p></footer>
+</body>
+</html>
